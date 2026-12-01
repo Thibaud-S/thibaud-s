@@ -37,6 +37,15 @@ Forum de discussion consacré à la cuisine épicée. Il intègre la gestion des
 
 ---
 
+### JavaEscape
+Projet scolaire
+
+Application développée en JavaFX mêlant mini-jeux et narration. Le joueur progresse à travers différentes scènes comprenant des dialogues, un quiz alimenté par une API externe ainsi qu'un mini-jeu de type Mastermind, avec plusieurs fins possibles selon ses performances.
+
+➡️ Dépôt GitHub : https://github.com/Thibaud-S/JavaEscape
+
+---
+
 ### Forum Recette Yboost (2026 - 2027)
 Projet scolaire | En cours de développement
 
@@ -100,6 +109,7 @@ Le projet est actuellement en phase de développement sous Unreal Engine et cont
 - CSS
 - JavaScript
 - SQLite
+- Java / JavaFX
 - Unreal Engine 5
 - Blueprint
 
