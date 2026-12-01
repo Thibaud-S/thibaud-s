@@ -3,6 +3,7 @@
 Étudiant en Bachelor 2 informatique à Ynov Lyon.
 
 🔗 LinkedIn : https://www.linkedin.com/in/thibaud-sellier
+
 📧 Contact : thibaudsellierpro@gmail.com
 
 ---
