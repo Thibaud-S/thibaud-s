@@ -15,7 +15,7 @@ Projet scolaire
 
 Adaptation sur navigateur du jeu **Puissance 4**. Deux joueurs s'affrontent au tour par tour en essayant d'aligner quatre jetons avant leur adversaire.
 
-➡️ Dépôt GitHub : https://github.com/titiThibaud/Power4_Projet
+➡️ Dépôt GitHub : https://github.com/thibaud-s/Power4_Projet
 
 ---
 
@@ -24,7 +24,7 @@ Projet scolaire | Dernière mise à jour en 2025
 
 Site web de présentation de mon profil entièrement généré à l'aide d'intelligences artificielles. L'objectif était d'apprendre à concevoir des prompts précis et efficaces afin d'obtenir un résultat cohérent avec les objectifs fixés et directement exploitable.
 
-➡️ Dépôt GitHub : https://github.com/titiThibaud/CV_par_IA
+➡️ Dépôt GitHub : https://github.com/thibaud-s/CV_par_IA
 
 ---
 
@@ -34,6 +34,15 @@ Projet scolaire
 Forum de discussion consacré à la cuisine épicée. Il intègre la gestion des utilisateurs, des publications, des commentaires, des mentions J'aime ainsi qu'un système de recherche.
 
 ➡️ Dépôt GitHub : https://github.com/Lyon-Ynov-Campus/forum-crak_hot
+
+---
+
+### JavaEscape
+Projet scolaire
+
+Application développée en JavaFX mêlant mini-jeux et narration. Le joueur progresse à travers différentes scènes comprenant des dialogues, un quiz alimenté par une API externe ainsi qu'un mini-jeu de type Mastermind, avec plusieurs fins possibles selon ses performances.
+
+➡️ Dépôt GitHub : https://github.com/Thibaud-S/JavaEscape
 
 ---
 
@@ -100,6 +109,7 @@ Le projet est actuellement en phase de développement sous Unreal Engine et cont
 - CSS
 - JavaScript
 - SQLite
+- Java / JavaFX
 - Unreal Engine 5
 - Blueprint
 
