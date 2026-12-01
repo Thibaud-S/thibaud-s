@@ -37,7 +37,7 @@ Forum de discussion consacré à la cuisine épicée. Il intègre la gestion des
 
 ---
 
-### JavaEscape
+### JavaEscape (2026)
 Projet scolaire
 
 Application développée en JavaFX mêlant mini-jeux et narration. Le joueur progresse à travers différentes scènes comprenant des dialogues, un quiz alimenté par une API externe ainsi qu'un mini-jeu de type Mastermind, avec plusieurs fins possibles selon ses performances.
