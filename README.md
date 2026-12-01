@@ -15,7 +15,7 @@ Projet scolaire
 
 Adaptation sur navigateur du jeu **Puissance 4**. Deux joueurs s'affrontent au tour par tour en essayant d'aligner quatre jetons avant leur adversaire.
 
-➡️ Dépôt GitHub : https://github.com/thibaud-s/Power4_Projet
+➡️ Dépôt GitHub : https://github.com/Thibaud-S/Power4_Projet
 
 ---
 
@@ -24,7 +24,7 @@ Projet scolaire | Dernière mise à jour en 2025
 
 Site web de présentation de mon profil entièrement généré à l'aide d'intelligences artificielles. L'objectif était d'apprendre à concevoir des prompts précis et efficaces afin d'obtenir un résultat cohérent avec les objectifs fixés et directement exploitable.
 
-➡️ Dépôt GitHub : https://github.com/thibaud-s/CV_par_IA
+➡️ Dépôt GitHub : https://github.com/Thibaud-S/CV_par_IA
 
 ---
 
